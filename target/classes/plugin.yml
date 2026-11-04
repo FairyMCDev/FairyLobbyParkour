@@ -1,0 +1,11 @@
+name: FairyLobbyParkour
+version: '1.0-SNAPSHOT'
+
+main: cn.fairymc.fairyLobbyParkour.Main
+api-version: '1.21'
+commands:
+  parkour:
+    description: 跑酷主指令
+permissions:
+  parkour.admin:
+    default: op
