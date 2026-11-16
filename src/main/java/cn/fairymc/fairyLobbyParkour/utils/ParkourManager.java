@@ -52,7 +52,10 @@ public class ParkourManager {
         Bukkit.getScheduler().runTaskTimer(plugin, () -> {
             for (UUID uuid : startTime.keySet()) {
                 Player player = Bukkit.getPlayer(uuid);
-                if (player != null) enforceNoFlight(player);
+                if (player != null) {
+                    GadgetsMenuHook.unequipGadget(player);
+                    enforceNoFlight(player);
+                }
             }
         }, 1L, 1L);
 
@@ -311,6 +314,8 @@ public class ParkourManager {
         if (teleport) {
             player.teleport(respawnLoc != null ? respawnLoc : startPlateLoc);
         }
+        player.closeInventory();
+        GadgetsMenuHook.unequipGadget(player);
         resetPlayerStatus(player);
         long now = System.currentTimeMillis();
         startTime.put(player.getUniqueId(), now);

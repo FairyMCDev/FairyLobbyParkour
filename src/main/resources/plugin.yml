@@ -3,6 +3,7 @@ version: '${version}'
 
 main: cn.fairymc.fairyLobbyParkour.Main
 api-version: '1.21'
+softdepend: [GadgetsMenu]
 commands:
   parkour:
     description: 跑酷主指令

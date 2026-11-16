@@ -70,6 +70,13 @@
     </repositories>
 
     <dependencies>
+        <dependency>
+            <groupId>com.yapzhenyie</groupId>
+            <artifactId>GadgetsMenu</artifactId>
+            <version>5.27.0</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/lib/GadgetsMenu.jar</systemPath>
+        </dependency>
 
         <dependency>
             <groupId>io.papermc.paper</groupId>

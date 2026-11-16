@@ -2,6 +2,7 @@ cn\fairymc\fairyLobbyParkour\utils\PacketHologram.class
 cn\fairymc\fairyLobbyParkour\utils\ParkourRecord.class
 cn\fairymc\fairyLobbyParkour\utils\ItemBuilder.class
 cn\fairymc\fairyLobbyParkour\listeners\ParkourListener.class
+cn\fairymc\fairyLobbyParkour\utils\GadgetsMenuHook.class
 cn\fairymc\fairyLobbyParkour\utils\MySQLManager.class
 cn\fairymc\fairyLobbyParkour\utils\ParkourManager$2.class
 cn\fairymc\fairyLobbyParkour\Main.class

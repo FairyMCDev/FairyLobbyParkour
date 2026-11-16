@@ -3,6 +3,7 @@ package cn.fairymc.fairyLobbyParkour.listeners;
 
 import cn.fairymc.fairyLobbyParkour.utils.CC;
 import cn.fairymc.fairyLobbyParkour.utils.ParkourManager;
+import cn.fairymc.fairyLobbyParkour.utils.GadgetsMenuHook;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
@@ -37,9 +38,12 @@ public class ParkourListener implements Listener {
         }
     }
 
-    @EventHandler
+    @EventHandler(priority = EventPriority.LOWEST)
     public void onInteract(PlayerInteractEvent event) {
         Player player = event.getPlayer();
+        if (ParkourManager.getInstance().isPlaying(player)) {
+            GadgetsMenuHook.unequipGadget(player);
+        }
 
         // 【核心】踩踏压力板原生事件
         if (event.getAction() == Action.PHYSICAL && event.getClickedBlock() != null) {
